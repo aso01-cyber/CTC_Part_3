@@ -1,0 +1,137 @@
+body {
+  background-image: url("bg.JPG");
+  margin: 0;
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.ribeye-regular {
+  font-family: "Ribeye", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body h2 {
+  font-style: italic;
+  font-family: "Ribeye", serif;
+  color: rgb(158, 207, 255);
+  font-size: 3em;
+  text-shadow: rgb(70, 40, 115) 2px 2px 5px;
+  text-align: center;
+  margin: 20px 0 0 0;
+}
+
+.tagline {
+  text-align: center;
+  font-family: "Ribeye", serif;
+  font-size: 1em;
+  color: #f14897;
+  font-style: italic;
+
+}
+
+.dots-moving {
+  border: none;
+  height: 12px;
+  width: 100%;
+  background-image: radial-gradient(circle, #f78a9c 3px, transparent 4px);
+  background-size: 20px 12px;
+background-repeat: repeat;
+  animation: dots-moving 2s linear infinite;
+}
+
+@keyframes dots-moving {
+  from { background-position: 0 50%; }
+  to   { background-position: 40px 50%; }
+}
+
+.reel-container {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+  flex: 1;
+  padding: 20px;
+  box-sizing: border-box;
+  min-height: 0;
+}
+
+.genre-card {
+  flex: 1;
+  --r: 13px;
+  display: flex;
+  flex-direction: column;
+  background: #bfeaf0;
+  padding: 16px;
+  mask: 
+    linear-gradient(#000 0 0) no-repeat
+     50%/calc(100% - 2*var(--r)) calc(100% - 2*var(--r)), 
+    radial-gradient(farthest-side,#000 97%,#0000) 
+     0 0/calc(2*var(--r)) calc(2*var(--r)) round;
+}
+
+
+.genre-card>div::-webkit-scrollbar {
+    width: 1vw;
+}
+
+.genre-card>div::-webkit-scrollbar-thumb {
+  margin-bottom: 4vh;
+  box-shadow: rgba(12, 73, 134, 0.28) 0px -32px 16px 3px inset;
+  background: linear-gradient(90deg, #f2cbf5 0%, rgba(255,253,226,0.8225884103641457) 26%, rgba(215, 114, 230, 0.879) 77%, rgba(246, 131, 246, 0.839) 100%);
+  border-radius:12vh;
+  display:inline-block;
+  padding:.2vh 1.2vh;
+}
+
+.genre-card h2 {
+  text-align: center;
+  color: rgb(97, 55, 11);
+  margin: 0 0 10px 0;
+  font-size: 1.2em;
+  flex-shrink: 0;
+}
+
+.screenings {
+  flex: 1;
+  overflow-y: auto;
+  min-height: 0;
+}
+
+.poster img {
+  width: 97%;
+  margin: 15px 0;
+  display: block;
+  border-radius: 4px;
+  transition: transform 0.3s ease, filter 0.3s ease;
+}
+
+.poster img:hover {
+  transform: scale(1.05);
+  filter: brightness(1.2);
+}
+
+.snack-float {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background-image: url(popcorn.png);
+  background-size: cover;
+  border-radius: 50% 50% 40% 40%;
+  animation: flyaround 86s infinite ease-in-out;
+}
+
+@keyframes flyaround {
+  0%   { transform: translate(100vw, 40vh) rotate(180deg); }
+  14%  { transform: translate(-10vw, 20vh) rotate(97deg); }
+  25%  { transform: translate(100vw, 80vh) rotate(170deg); }
+  30%  { transform: translate(-100vw, 40vh) rotate(360deg); }
+  42%  { transform: translate(100vw, 60vh) rotate(360deg); }
+  56%  { transform: translate(-10vw, 10vh) rotate(360deg); }
+  67%  { transform: translate(100vw, 86vh) rotate(279deg); }
+  70%  { transform: translate(-100vw, 73vh) rotate(315deg); }
+  88%  { transform: translate(100vw, 15vh) rotate(367deg); }
+  94%  { transform: translate(-10vw, 90vh) rotate(408deg); }
+  100% { transform: translate(100vw, 10vh) rotate(455deg); }
+}

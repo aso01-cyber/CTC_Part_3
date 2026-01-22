@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Welcome
+
+        </title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Ribeye&display=swap');
+
+        body {
+        background: linear-gradient(to bottom,
+        rgb(189, 250, 225),
+        #ffffff,
+        rgb(234, 156, 159)
+        );
+        margin: 0;
+        overflow: hidden;
+        }
+
+        .television{
+        box-sizing: border-box;
+        margin: 0;
+        display: flex;
+        height: 100vh;
+        justify-content: center;
+        align-items: center;
+        }
+
+        img:hover {
+        transform: scale(1.05);
+        filter:saturate(1.7)
+        }
+
+    .snack-float {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+    background-image: url(popcorn.png);
+    background-size: cover;
+    animation: flyaround 86s infinite ease-in-out;
+}
+
+@keyframes flyaround {
+  0%   { transform: translate(100vw, 40vh) rotate(180deg); }
+  14%  { transform: translate(-10vw, 20vh) rotate(97deg); }
+  25%  { transform: translate(100vw, 80vh) rotate(170deg); }
+  30%  { transform: translate(-100vw, 40vh) rotate(360deg); }
+  42%  { transform: translate(100vw, 60vh) rotate(360deg); }
+  56%  { transform: translate(-10vw, 10vh) rotate(360deg); }
+  67%  { transform: translate(100vw, 86vh) rotate(279deg); }
+  70%  { transform: translate(-100vw, 73vh) rotate(315deg); }
+  88%  { transform: translate(100vw, 15vh) rotate(367deg); }
+  94%  { transform: translate(-10vw, 90vh) rotate(408deg); }
+  100% { transform: translate(100vw, 10vh) rotate(455deg); }
+}
+    </style> 
+</head>
+    <body>
+    <div class="snack-float"></div>
+
+    <div class="television"><a href="home.html"><img src="television.png" alt="screen"></a></div>
+
+
+    </p>
+
+</body>
+</html>
